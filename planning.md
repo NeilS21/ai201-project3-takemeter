@@ -56,6 +56,37 @@ A frustrated post after a loss might include a sweeping claim ("this team is ter
 
 ---
 
+## Documented Hard Cases
+
+These are 3 specific examples encountered during annotation that genuinely sat at the boundary between two labels, and what was decided.
+
+**Hard case 1:**
+> *"Beal's max contract is the single largest mistake in NBA history on a per-win basis. His PER relative to salary ranks dead last among max contract players since 2010."*
+
+**Why it's hard:** The post cites two specific stats (PER relative to salary, ranking among max contracts since 2010), which points toward `analysis`. But the framing — "single largest mistake in NBA history" — is a sweeping, unqualified superlative that goes well beyond what the stats actually prove. The numbers are real but cherry-picked to support a predetermined verdict rather than to build a genuine argument.
+
+**Decision:** `analysis` — the stats are specific and verifiable and do substantively support the claim, even if the conclusion is overstated. Per the decision rule, verifiable evidence that would support the claim even without the opinion framing tips it to `analysis`.
+
+---
+
+**Hard case 2:**
+> *"I cannot watch this team anymore. Same mistakes every single game. I'm done."*
+
+**Why it's hard:** "Same mistakes every single game" reads like a general claim about the team's pattern of play, which could qualify as a `hot_take`. But the post has no specific argument — it's pure frustration venting. The phrase "I'm done" signals this is tied to a specific moment (a bad game just happened), not a reasoned position someone would write on a random Tuesday.
+
+**Decision:** `reaction` — the emotional register and lack of any structured claim place it firmly in in-the-moment venting. The generalized language ("every single game") is a feature of frustrated reactions, not genuine analysis of a pattern.
+
+---
+
+**Hard case 3:**
+> *"Wembanyama is already better than every center in the league right now and he's only 20."*
+
+**Why it's hard:** The mention of his age ("only 20") could be read as evidence — a contextual data point supporting the claim. This is exactly the kind of surface-level stat that makes a post feel like `analysis` when it's actually not. There are no defensive ratings, comparison stats, or structured reasoning — just a bold assertion with one decorative fact attached.
+
+**Decision:** `hot_take` — a single age reference does not constitute a supported argument. The claim is stated as a conclusion with no reasoning chain. Decorative facts that don't structurally support the claim do not qualify as evidence under the decision rule.
+
+---
+
 ## Data Collection Plan
 
 **Source:** Reddit — r/nba  
